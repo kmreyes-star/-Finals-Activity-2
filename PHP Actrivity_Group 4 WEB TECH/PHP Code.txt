@@ -1,0 +1,163 @@
+ACTIVITY 1: Basic Output
+
+<?php
+echo "Name: Kieth Adrian Villaflor<br>";
+print "Course: BSIT 1C <br>";
+?>
+
+<?php
+echo "Name: Mary Grace Urdaneta <br>";
+print "Course: BSIT 1C <br>";
+?>
+
+<?php
+echo "Name: Karissa Mae Reyes <br>";
+print "Course: BSIT 1C <br>";
+?>
+
+<?php
+echo "Name:Jed Andrei Montiel <br>";
+print "Course: BSIT 1C <br>";
+?>
+
+<?php
+echo "Name: Kristian Lex Suson <br>";
+print "Course: BSIT 1C <br>";
+?>
+
+<?php
+echo "Name:Mark Ruben Boncolmo <br>";
+print "Course: BSIT 1C <br>";
+?>
+
+<?php
+echo "Name: Ashley Navarro <br>";
+print "Course: BSIT 1C <br>";
+?>
+
+<?php
+echo "Name: John Michael Lluveras <br>";
+print "Course: BSIT 1C <br>";
+?>
+
+<?php
+echo "Name: Cymil Mison <br>";
+print "Course: BSIT 1C <br>";
+?>
+
+<?php
+echo "Name:Samatha Flores <br>";
+print "Course: BSIT 1C <br>";
+?>
+
+
+
+A semicolon is the symbol that is used to finish or end every PHP statement.
+Echo works faster than print because it does not return any value after displaying the output, while print always returns a value.
+
+
+</body>
+</html>
+
+ACTIVITY 2: Multiple Outputs
+
+<?php
+
+echo "We are now learning how to communicate with a server.<br>";
+echo "Every script we write makes us a better developer.<br>";
+echo "The journey has just begun stay curious!";
+
+?>
+
+ACTIVITY 3: Declaring Variables
+<?php
+$studentName = "Karissa Reyes";
+$gpa = 1.25;                  
+$isEnrolled = true;          
+
+echo "Student: " . $studentName . "<br>";
+
+echo "Current GPA: $gpa<br>";
+
+echo "Status: Active Learning";
+?>
+
+ACTIVITY 4: Variable Rules
+
+<?php
+$name1 = "Greys"; 
+$age = 18;    
+
+echo "Name: " . $name1 . "<br>";
+echo "Age: " . $age;
+?>
+
+ACTIVITY 5: Arithmetic Operators
+
+<?php
+$price = 250;
+$quantity = 3;
+$discount = 50;
+
+$total = $price * $quantity;
+$finalPrice = $total - $discount;
+$splitBill = $finalPrice / 2; //imagine we're selling trends clothes
+
+echo "Item Price: ₱$price<br>";
+echo "Quantity: $quantity<br>";
+echo "Subtotal: ₱$total<br>";
+echo "Discount Applied: -₱$discount<br>";
+echo "<strong>Final Total: ₱$finalPrice</strong><br>";
+echo "Amount per person: ₱$splitBill";
+?>
+
+ACTIVITY 6: Assignment Operators
+
+<?php
+$battery = 100;
+$usage = 15;
+
+//usage of our laptop
+$battery -= $usage; 
+
+echo "Battery remaining: " . $battery . "%";
+?>
+ 
+Answer:The output will be **8** because the `+=` operator adds 3 to the initial value of 5 and updates the variable.
+
+ACTIVITY 7: Comparison Operators
+<?php
+//boolean
+$enteredPin = "1234"; 
+$storedPin = 1234;  
+echo "Are they the same value? ";
+var_dump($enteredPin == $storedPin); 
+
+echo "<br>Are they identical types? ";
+var_dump($enteredPin === $storedPin);
+
+echo "<br>Are they different? ";
+var_dump($enteredPin != $storedPin);
+?>
+
+MINI PROJECT
+<?php
+$num1 = 8;
+$num2 = 4;
+
+// Calculate all operations
+$sum        = $num1 + $num2;
+$difference = $num1 - $num2;
+$product    = $num1 * $num2;
+$quotient   = $num1 / $num2;
+
+// Display the results
+echo "Number 1: $num1 <br>";
+echo "Number 2: $num2 <br>";
+echo "________________<br>";
+echo "Sum: $sum <br>";
+echo "Difference: $difference <br>";
+echo "Product: $product <br>";
+echo "Quotient: $quotient";
+?>
+
